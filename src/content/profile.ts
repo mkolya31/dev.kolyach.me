@@ -1,4 +1,4 @@
-export const sourceUrl = 'https://github.com/mkolya31/laba-cv';
+export const sourceUrl = 'https://github.com/mkolya31/dev.kolyach.me';
 export const phrases = [
   'Сделал этот сайт за выходные',
   'лучший разработчик Сбера 2023',
