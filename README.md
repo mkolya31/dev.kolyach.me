@@ -1,4 +1,4 @@
-# laba-cv
+# dev.kolyach.me
 
 Сайт Максима Коляченко: Next.js App Router, React, TypeScript. Статический экспорт для nginx на Ubuntu.
 
